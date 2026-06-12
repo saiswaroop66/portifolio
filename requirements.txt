@@ -1,0 +1,46 @@
+Frontend Developer Portfolio Website
+
+Project Requirements:
+
+1. Technologies Used
+   - HTML5
+   - CSS3
+
+2. Features
+   - Responsive Navigation Bar
+   - Hero Section with Profile Photo
+   - About Me Section
+   - Skills Section
+   - Projects Showcase Section
+   - Learning Roadmap Section
+   - Contact Information Section
+   - Resume View Button
+   - Smooth Scrolling Navigation
+   - Hover Effects and Animations
+   - Mobile Responsive Design
+
+3. Sections Included
+   - Home
+   - About
+   - Skills
+   - Projects
+   - Roadmap
+   - Contact
+
+4. Design Requirements
+   - Modern UI Design
+   - Dark Theme Interface
+   - Glassmorphism Cards
+   - Professional Typography
+   - Consistent Color Scheme
+   - Interactive Hover Effects
+
+5. Browser Requirements
+   - Google Chrome
+
+6. Project Assets
+   - Profile Image
+   - Resume PDF
+   - Project Information
+   - Contact Details
+
